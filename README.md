@@ -2,7 +2,7 @@
 
 [Explore Cell Ontology in WebVOWL](https://webvowl.thompsonaxiomata.com/#cl-official) · [Educational extract](https://webvowl.thompsonaxiomata.com/#cell-ontology-immune-cells) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/cl/) · [Publisher resource](https://obofoundry.org/ontology/cl.html)
 
-v2026-11-13 · 2026-11-16 · Cell Ontology Consortium. Includes 3,967 CL identifiers plus imported classes, including anatomical terms. [Publisher download](https://github.com/obophenotype/cell-ontology/releases/download/v2026-11-13/cl.owl) Search the index by name or identifier. WebVOWL displays one neighborhood at a time.
+v2026-12-22 · 2026-12-23 · Cell Ontology Consortium. Release-wide class counts include imported and deprecated identifiers where present. [Publisher download](https://github.com/obophenotype/cell-ontology/releases/download/v2026-12-22/cl.owl) Search the index by name or identifier. WebVOWL displays one neighborhood at a time.
 
 Identifies cell types across organisms. Follow the same accession into different repositories to compare the descriptions.
 
@@ -14,7 +14,7 @@ flowchart LR
 
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
-This personal fork follows [obophenotype/cell-ontology](https://github.com/obophenotype/cell-ontology) at [`d12dbab1eb`](https://github.com/obophenotype/cell-ontology/commit/d12dbab1ebf896ed865d87c02455ef2dd25a2293). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+This personal fork follows [obophenotype/cell-ontology](https://github.com/obophenotype/cell-ontology) at [`afd122b65d`](https://github.com/obophenotype/cell-ontology/commit/afd122b65dc89cc2024885af6c93b146d3ea1ae6). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
 
 ---
 
