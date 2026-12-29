@@ -40,6 +40,8 @@ Editors documentation:
 Training materials from the 2020 CL Training Workshop are available at https://github.com/obophenotype/cell-ontology-training.
 
 
+New here? The [overview](docs/overview/README.md) has a map of the main parts, a sample query and a graph you can browse.
+
 ## Twice monthly calls
   
 Third Wednesday of the month, 8am PT/11am ET (CL)  
