@@ -4,6 +4,16 @@
 
 v2026-12-22 · 2026-12-23 · Cell Ontology Consortium. Release-wide class counts include imported and deprecated identifiers where present. [Publisher download](https://github.com/obophenotype/cell-ontology/releases/download/v2026-12-22/cl.owl) Search the index by name or identifier. WebVOWL displays one neighborhood at a time.
 
+<p align="center"><a href="https://thompson-axiomata.github.io/cell-ontology/"><img src="https://raw.githubusercontent.com/thompson-axiomata/cell-ontology/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of Cell Ontology, 32 of its best-connected classes"></a></p>
+
+| | |
+|---|---|
+| **Documentation** | [Term reference with embedded WebVOWL](https://thompson-axiomata.github.io/cell-ontology/) · 3,724 classes, 3 properties |
+| **Persistent IRI** | <http://purl.obolibrary.org/obo/cl.owl> ([OBO PURL](https://obofoundry.org/id-policy)) |
+| **Thompson Axiomata namespace** | <https://thompsonaxiomata.com/ns/cl> |
+| **Atlas record** | <https://thompsonaxiomata.com/atlas/record/cl/> |
+| **License** | [CC BY 4.0](https://obofoundry.org/ontology/cl.html) |
+
 Identifies cell types across organisms. Follow the same accession into different repositories to compare the descriptions.
 
 ```mermaid
@@ -15,6 +25,8 @@ flowchart LR
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
 This Thompson Axiomata fork follows [obophenotype/cell-ontology](https://github.com/obophenotype/cell-ontology) at [`afd122b65d`](https://github.com/obophenotype/cell-ontology/commit/afd122b65dc89cc2024885af6c93b146d3ea1ae6). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+
+<p><img src="https://raw.githubusercontent.com/thompson-axiomata/cell-ontology/axiomata-docs/resources/brand-mark.svg" width="20" alt=""> Guide by <a href="https://thompsonaxiomata.com/about?utm_source=github&utm_medium=readme&utm_campaign=cell-ontology">Brent Alexander Thompson</a>, <a href="https://thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=cell-ontology">Thompson Axiomata LLC</a> · <a href="https://thompsonaxiomata.com/services/ontology-development?utm_source=github&utm_medium=readme&utm_campaign=cell-ontology">Ontology development</a> · <a href="https://thompsonaxiomata.com/services/permanent-identifiers?utm_source=github&utm_medium=readme&utm_campaign=cell-ontology">Permanent identifiers</a> · <a href="https://learn.thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=cell-ontology">Learn</a> · <a href="https://thompsonaxiomata.com/contact?utm_source=github&utm_medium=readme&utm_campaign=cell-ontology">Book a call</a></p>
 
 ---
 
