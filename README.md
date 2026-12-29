@@ -14,7 +14,7 @@ flowchart LR
 
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
-This personal fork follows [obophenotype/cell-ontology](https://github.com/obophenotype/cell-ontology) at [`afd122b65d`](https://github.com/obophenotype/cell-ontology/commit/afd122b65dc89cc2024885af6c93b146d3ea1ae6). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+This Thompson Axiomata fork follows [obophenotype/cell-ontology](https://github.com/obophenotype/cell-ontology) at [`afd122b65d`](https://github.com/obophenotype/cell-ontology/commit/afd122b65dc89cc2024885af6c93b146d3ea1ae6). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
 
 ---
 
