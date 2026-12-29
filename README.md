@@ -1,8 +1,12 @@
-## Cell Ontology · Independent study guide
+## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> Cell Ontology · Independent study guide
 
 [Explore Cell Ontology in WebVOWL](https://webvowl.thompsonaxiomata.com/#cl-official) · [Educational extract](https://webvowl.thompsonaxiomata.com/#cell-ontology-immune-cells) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/cl/) · [Publisher resource](https://obofoundry.org/ontology/cl.html)
 
 v2026-12-22 · 2026-12-23 · Cell Ontology Consortium. Release-wide class counts include imported and deprecated identifiers where present. [Publisher download](https://github.com/obophenotype/cell-ontology/releases/download/v2026-12-22/cl.owl) Search the index by name or identifier. WebVOWL displays one neighborhood at a time.
+
+<a href="axiomata/ontology-map.svg"><img src="axiomata/ontology-map.svg" alt="Cell Ontology (CL) architecture: top level, reused ontologies, cell types"></a>
+
+**[Starter kit](axiomata/README.md)**: load it into Oxigraph and run sample queries.
 
 <p align="center"><a href="https://thompson-axiomata.github.io/cell-ontology/"><img src="https://raw.githubusercontent.com/thompson-axiomata/cell-ontology/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of Cell Ontology, 32 of its best-connected classes"></a></p>
 
